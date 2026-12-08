@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">LearnHub</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#dashboard">Dashboard</a>
+        </nav>
+
+        <button class="login-btn" onclick="showMessage('Welcome to LearnHub!')">
+            Student
+        </button>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to Learning Management System</h1>
+            <p>Learn new skills, explore courses and improve your knowledge.</p>
+            <a href="#courses" class="start-btn">Explore Courses</a>
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard" id="dashboard">
+        <h2>Student Dashboard</h2>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3 id="enrolledCount">0</h3>
+                <p>Enrolled Courses</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>6</h3>
+                <p>Available Courses</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completedCount">0</h3>
+                <p>Completed Courses</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <h2>Available Courses</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search courses..."
+        >
+
+        <div class="course-container" id="courseContainer">
+
+            <div class="course-card">
+                <div class="course-icon">💻</div>
+                <h3>HTML & CSS</h3>
+                <p>Learn website development from basics.</p>
+                <button onclick="enrollCourse('HTML & CSS')">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">☕</div>
+                <h3>Java Programming</h3>
+                <p>Learn Java programming and OOP concepts.</p>
+                <button onclick="enrollCourse('Java Programming')">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🐍</div>
+                <h3>Python Programming</h3>
+                <p>Understand Python programming basics.</p>
+                <button onclick="enrollCourse('Python Programming')">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🗄️</div>
+                <h3>Database Management</h3>
+                <p>Learn SQL and database concepts.</p>
+                <button onclick="enrollCourse('Database Management')">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📊</div>
+                <h3>Data Structures</h3>
+                <p>Learn arrays, stacks, queues and trees.</p>
+                <button onclick="enrollCourse('Data Structures')">Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Build interactive websites.</p>
+                <button onclick="enrollCourse('Web Development')">Enroll Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- My Enrollments -->
+    <section class="my-courses">
+        <h2>My Enrolled Courses</h2>
+        <ul id="enrolledList">
+            <li>No courses enrolled yet.</li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 LearnHub - Learning Management System</p>
+        <p>Designed by Student</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
